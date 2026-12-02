@@ -1,25 +1,14 @@
-# Let's Build Our Future 🚀
-I'm a student trying to build a future through learning, experimentation, and creating things.
-I don't have everything figured out. This repository is where I'll document the process.
+# Hey, I'm Kanha 👋
 
-What I'm exploring
-- Artificial Intelligence & Machine Learning
-- Programming and Software Development
-- Building useful projects
-- Open Source
-- Technology and Innovation
-- Ideas worth experimenting with
+### I'm here to learn, explore, experiment, and build things that matter.
 
-My approach
-- Learn something.
-- Build something.
-- Document what I discover.
-- Share my mistakes and progress.
-- Keep improving.
+I believe the best way to understand the world is to try building something in it.
 
-The goal
-Become someone capable of turning interesting ideas into useful things.
-No fake milestones. No pretending to know everything.
-Just consistent work.
+I'm at the beginning of my journey. I have a lot to learn, countless questions to explore, and ideas I'd love to turn into reality.
 
-**Let's build our future.**
+I'm fascinated by technology, science, artificial intelligence, and the endless possibilities that emerge when curiosity meets engineering.
+
+But more than anything, I want to be a builder.
+
+Someone who doesn't just observe problems but tries to understand them. Someone who doesn't just talk about ideas but takes the initiative to bring them to life.
+
